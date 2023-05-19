@@ -24,6 +24,3 @@
 |13|what type of debris should be cleaned? |dust and dirt|Function|
 |14|how should the machine be powered?|battery powered|Function|
 |15|what is the overall efficiency of the solar panel? |15% to 20%|Constraint|
-
-
-

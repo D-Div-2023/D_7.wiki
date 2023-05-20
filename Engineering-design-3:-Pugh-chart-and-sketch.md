@@ -39,7 +39,7 @@
 |Safety|	1	|does not pose significant safety risks,but can be potential hazards|
 |Ease of use	|2	|does not require complex procedures or specialized knowledge|
 |Size	|3|	Wiping can be performed using various tools or materials varying in size|
-|Light weight|	3	lightweight|easy to handle and maneuver|
+|Light weight|	3|	lightweight easy to handle and maneuver| 
 |Cost|	2|	can be affordable and reusable wiping tools|
 |Safety|	-1	|High-pressure air can cause injury or damage|
 |Ease of use|	2|	moderately easy to use compared to Concept 1|

@@ -23,27 +23,27 @@
 |Total|---|0|8|11|10|
 
 
-### Task 3: Junction for the score given
-|Objective|Score allotted| Junction for the score|
-|---------|--------------|-----------------------|
-|Safety|	DATUM|	REFERENCE MODEL|
-|Ease of use|	DATUM	|REFERENCE MODEL|
-|Size	|DATUM	|REFERENCE MODEL|
-|Light weight|	DATUM|	REFERENCE MODEL|
-|Cost|	DATUM|	REFERENCE MODEL|
-|Safety	|-1	|risk of injury from suction|
-|Ease of use|	2	| user-friendly and can effectively clean various surfaces|
-|Size	|2	|they are designed to be relatively compact compared to it|
-|Light weight|	3|	lightweight for easy maneuverability and handling|
-|Cost|	2	|budget-friendly options|
-|Safety|	1	|does not pose significant safety risks,but can be potential hazards|
-|Ease of use	|2	|does not require complex procedures or specialized knowledge|
-|Size	|3|	Wiping can be performed using various tools or materials varying in size|
-|Light weight|	3|	lightweight easy to handle and maneuver| 
-|Cost|	2|	can be affordable and reusable wiping tools|
-|Safety|	-1	|High-pressure air can cause injury or damage|
-|Ease of use|	2|	moderately easy to use compared to Concept 1|
-|Size	|3	|They can range from small, portable air compressors to larger systems|
-|Light weight|	3	|typically designed to be lightweight for easy transportation and mobility.|
-|Cost	|3	|devices can be affordable|
+### Task 3: Justification for the score given
+|Design No.|Objective|Score allotted| Justification for the score|
+|----|---------|--------------|-----------------------|
+|01|Safety|	DATUM|	REFERENCE MODEL|
+||Ease of use|	DATUM	|REFERENCE MODEL|
+||Size	|DATUM	|REFERENCE MODEL|
+||Light weight|	DATUM|	REFERENCE MODEL|
+||Cost|	DATUM|	REFERENCE MODEL|
+|02|Safety	|-1	|risk of injury from suction|
+||Ease of use|	2	| user-friendly and can effectively clean various surfaces|
+||Size	|2	|they are designed to be relatively compact compared to it|
+||Light weight|	3|	lightweight for easy maneuverability and handling|
+||Cost|	2	|budget-friendly options|
+|03|Safety|	1	|does not pose significant safety risks,but can be potential hazards|
+||Ease of use	|2	|does not require complex procedures or specialized knowledge|
+||Size	|3|	Wiping can be performed using various tools or materials varying in size|
+||Light weight|	3|	lightweight easy to handle and maneuver| 
+||Cost|	2|	can be affordable and reusable wiping tools|
+|04|Safety|	-1	|High-pressure air can cause injury or damage|
+||Ease of use|	2|	moderately easy to use compared to Concept 1|
+||Size	|3	|They can range from small, portable air compressors to larger systems|
+||Light weight|	3	|typically designed to be lightweight for easy transportation and mobility.|
+||Cost	|3	|devices can be affordable|
 		

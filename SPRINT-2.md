@@ -13,7 +13,7 @@ V=3.14 * 9 * 24
 
 Volume of cylindrical brush=678.5 cm^3.
 
-Mass calculation of the Brush.
+### Mass calculation of the Brush.
 
 density of brush made of (nylon6,6)=1.14 g/cm^3.
 
@@ -31,7 +31,7 @@ Force=0.2 * 0.77349 * 9.8.
 
 Force=1.5160N
 
-Calculation of Torque 
+### Calculation of Torque 
 
 Torque=force * radius.
 
@@ -90,6 +90,8 @@ Force=friction  coefficient * mass * gravity
 Force=0.4 * 0.637685 * 9.8
 
 Force= 2.499N
+
+### Calculation of Torque 
 
 Torque=Force*radius
  

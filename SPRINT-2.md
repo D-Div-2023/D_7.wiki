@@ -1,5 +1,5 @@
-# Mass Calculation
-We are using Three Motors
+# Motor Calculation
+
 
 Volume of cylindrical brush(V):
 

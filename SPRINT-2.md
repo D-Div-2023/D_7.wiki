@@ -1,6 +1,6 @@
 # Mass Calculation
 ##we are using three motors
-##Two stepper motors are used
+##Two stepper motors are used and one gearwheel gearmotor.
 
 # gear wheel gear motor
 ## volume of cylindrical brush:

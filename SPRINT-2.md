@@ -1,56 +1,104 @@
 # Mass Calculation
-##we are using three motors
-##Two stepper motors are used and one gearwheel gearmotor.
+We are using Three Motors
 
-# gear wheel gear motor
-## volume of cylindrical brush:
-### V=3.14r*r*h
-### V=3.14*3*3*24
-### V=678.5 cubic cm
+Volume of cylindrical brush(V):
 
-### Mass=volume*density
-### Mass=678.5*1
-### Mass=678.5 gram =o.678kg
+radius of the brush (r)=3 cm.
 
-### Force=mass*gravity
-### Force=0.678*9.8
-### Force=6.644N
+height of the brush (h)=24 cm.
+ 
+V=pi*(r^2)*h
 
-## Torque=force*radius
-### Torque=6.644*0.3
-### Torque=1.99Nm
+V=3.14 * 9 * 24
 
-## Stepper motor
+V=678.5 cm^3.
 
-## volume=length*breadth*height
-### Volume =26*4*0.5 
-### Volume= 52 cubic cm
+Mass calculation of the Brush.
 
-## mass=volume*density
-### mass=52*1.19
-### mass=61.88 grams
+density of brush made of (nylon6,6)=1.14 g/cm^3.
 
-## total mass=61.88+678.5+20+20+2*200
-## total mass=1180.38gram
+Mass=volume * density
 
- ### we are using two stepper motor
-## so, Total mass/2
-### Total mass =1180.38/2
-### Total mass =590.19grams =0.59kg
+Mass=678.5 * 1.14
 
-## Force=mass*gravity
-### Force=0.59*9.8
-### Force=5.782N
+Mass=773.49 gram =0.77349 kg.
 
-## Torque=Force*radius
-### Torque=5.782*0.02
-### torque=0.11564Nm
-### Torque of each stepper motor is 0.11564Nm
+Force=friction  coefficient * mass * gravity
 
-## TOrque=0.11564*factor of safety
-### Torque=0.11564*2.25
-### Torque=0.2601Nm
-### Torque of each motor is 0.260Nm
+Gravity is considered to be 9.8 m/s^2.
+
+Force=0.2 * 0.77349 * 9.8.
+
+Force=1.5160N
+
+Torque=force * radius.
+
+Torque=6.644*0.03
+
+Torque=0.04548 Nm.
+
+Factor of Safety=2.25
+
+Total Torque= Torque * Factor of Safety
+
+Total Torque =0.04548 * 2.25
+
+Total Torque=0.10233 Nm.
+
+
+Calculation for support for the base
+
+volume=length * breadth * height
+Volume =26 * 4 * 0.5 
+Volume= 52 cm^3.
+
+mass=volume * density
+
+density of acrylic sheet=1.19 g/cm^3.
+
+mass=52 * 1.19
+
+mass=61.88 grams
+
+Total Mass=support mass + brush mechanism mass + motor support mass +  ( motor mass * 2 )
+
+Total mass=61.88 + 773.49 + 40 + ( 2 * 200 )
+
+Total mass= 1275.37 gram=1.27537 kg.
+
+We are using 2 motors 
+
+Therefore 
+
+Weight on each Motor = Total mass / 2
+
+Total mass = 1275.37 / 2
+
+Total mass =637.685 grams =0.637685 kg
+
+Force=friction  coefficient * mass * gravity
+
+Force=0.4 * 0.637685 * 9.8
+
+Force= 2.499N
+
+Torque=Force*radius
+ 
+Torque= 2.499 * 0.02
+
+Torque=0.04998 Nm
+
+Torque of each Motor is 0.04998 Nm
+
+Factor of Safety=2.25
+
+Torque=0.04998 * factor of safety
+
+Torque=0.04998 * 2.25
+
+Torque=0.112455 Nm
+
+Total Torque on each motor = 0.112455 Nm
 
 
 

@@ -31,6 +31,8 @@ Force=0.2 * 0.77349 * 9.8.
 
 Force=1.5160N
 
+Calculation of Torque 
+
 Torque=force * radius.
 
 Torque=6.644*0.03

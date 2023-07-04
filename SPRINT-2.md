@@ -47,11 +47,18 @@ Total Torque =0.04548 * 2.25
 
 Total Torque=0.10233 Nm.
 
+As per our calculations we do not need controlled movement for brush.
 
-Calculation for support for the base
+Hence DC motor is used.
+
+# Calculations for Assembly Movement.
+ 
+1)Calculation for support for the base
 
 volume=length * breadth * height
+
 Volume =26 * 4 * 0.5 
+
 Volume= 52 cm^3.
 
 mass=volume * density
@@ -62,11 +69,11 @@ mass=52 * 1.19
 
 mass=61.88 grams
 
-Total Mass=support mass + brush mechanism mass + motor support mass +  ( motor mass * 2 )
+Total Mass=support mass + Mass of Brush Assembly + Motor Support Mass +  ( motor mass * 2 )
 
-Total mass=61.88 + 773.49 + 40 + ( 2 * 200 )
+Total Mass=61.88 + 773.49 + 40 + ( 2 * 200 )
 
-Total mass= 1275.37 gram=1.27537 kg.
+Total Mass= 1275.37 gram=1.27537 kg.
 
 We are using 2 motors 
 
@@ -103,6 +110,9 @@ Torque=0.112455 Nm
 Total Torque on each motor = 0.112455 Nm
 
 
+As per our calculations we need a movement controlled motors to move the rack and pinion.
+
+Hence we go for the Stepper Motor.
 
 
 

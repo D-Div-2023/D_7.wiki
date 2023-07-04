@@ -116,7 +116,18 @@ As per our calculations we need a movement controlled motors to move the rack an
 
 Hence we go for the Stepper Motor.
 
+## Adapter Calculations
+DC motor -300 mA
 
+2 Stepper motor-2 A
+
+Aurdino mega 2560 - 5 Volt ,1 Ampere
+
+Total Adaptor needed
+
+5V - 1 ampere
+
+9V - 2 ampere
 
 
 

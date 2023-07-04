@@ -11,7 +11,7 @@ V=pi*(r^2)*h
 
 V=3.14 * 9 * 24
 
-V=678.5 cm^3.
+Volume of cylindrical brush=678.5 cm^3.
 
 Mass calculation of the Brush.
 

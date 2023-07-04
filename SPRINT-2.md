@@ -14,11 +14,11 @@
 
 ### Force=mass*gravity
 ### Force=0.678*9.8
-### Force=6.644kN
+### Force=6.644N
 
 ## Torque=force*radius
 ### Torque=6.644*0.3
-### Torque=1.99KNm
+### Torque=1.99Nm
 
 ## Stepper motor
 
@@ -40,17 +40,17 @@
 
 ## Force=mass*gravity
 ### Force=0.59*9.8
-### Force=5.782kN
+### Force=5.782N
 
 ## Torque=Force*radius
 ### Torque=5.782*0.02
-### torque=0.11564KNm
-### Torque of each stepper motor is 0.11564KNm
+### torque=0.11564Nm
+### Torque of each stepper motor is 0.11564Nm
 
 ## TOrque=0.11564*factor of safety
 ### Torque=0.11564*2.25
-### Torque=0.2601KNm
-### Torque of each motor is 0.2601KNm
+### Torque=0.2601Nm
+### Torque of each motor is 0.260Nm
 
 
 

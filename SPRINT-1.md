@@ -20,7 +20,7 @@ Volume of cylindrical brush=678.5 cm^3.
 
 ### Mass calculation of the Brush.
 
-density of brush made of (nylon6,6)=1.14 g/cm^3.
+density of brush=1.14 g/cm^3.
 
 Mass=volume * density
 

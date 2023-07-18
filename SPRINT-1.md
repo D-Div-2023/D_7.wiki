@@ -123,15 +123,12 @@ Hence we go for the Stepper Motor.
 ## Adapter Calculations
 DC motor -300 mA
 
-2 Stepper motor-2 A
+2 Stepper motor-1.5 A
 
-Aurdino mega 2560 - 5 Volt ,1 Ampere
+Aurdino mega 2560
 
 Total Adaptor needed
-
-5V - 1 ampere
-
-9V - 2 ampere
+12V - 1.5 ampere
 
 
 
